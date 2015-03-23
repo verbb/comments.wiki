@@ -16,7 +16,7 @@ With this template tag, you can output a list of comments for the particular ent
 - `entry` _(EntryModel)_ - Pass in the EntryModel to fetch comments for. Required.
 - `params` _(object)_ - Options to filter comments by. Supports any options available to [http://buildwithcraft.com/docs/templating/craft.entries](craft.entries). Optional
 
-The template tag does not include any CSS or JS to assist with your forms. The HTML code is based largely on Bootstrap, and is easily stylable through the many classes provided. Have a look at [comments.html](https://github.com/engram-design/Comments/master/comments/templates/_forms/templates/comment.html) for the templating code used.
+The template tag does not include any CSS or JS to assist with your forms. The HTML code is based largely on Bootstrap, and is easily stylable through the many classes provided. Have a look at [comments.html](https://github.com/engram-design/Comments/master/comments/templates/_forms/templates) for the templating code used.
 
 To customise this form, consult the [Overriding templates](https://github.com/engram-design/Comments/wiki/Template-Reference#overriding-templates) section.
 
@@ -42,30 +42,45 @@ This tag allows you to fetch all comments, according to the criteria you provide
 
 ## Overriding templates
 
-If you'd prefer to make your own templates for listing comments - go right ahead! You can either use the `all` tag to completely write your own, or override the default templates for the single-line `form` tag.
+If you'd prefer to make your own templates for listing comments - go right ahead! You can either use the `all()` tag to completely write your own, or override the default templates for the single-line `form()` tag.
 
-To override the `form` tag templates, first create a folder in your templates folder. Go to the Comments plugin settings, and enter this folder name in the field provided, and hit Save.
+To override the `form()` tag templates, first create a folder in your templates folder. Go to the Comments plugin settings, and enter this folder name in the field provided, and hit Save.
 
-Navigate to the following file in the plugin directory `craft/plugins/comments/templates/_forms/templates/comment.html`. Copy this file into the folder your created in your templates folder. You're now all set to change anything you like in this file.
+Navigate to the following folder in the plugin directory `craft/plugins/comments/templates/_forms/templates`. Copy all the files in this folder into the folder your created in your templates folder. You're now all set to change anything you like in this file.
+
+
+### Template files
+
+There are 3 template files that are available to you. You can use all 3, or just the `comments.html` file.
+
+
+#### comments.html [view template](https://github.com/engram-design/Comments/master/comments/templates/_forms/templates/comments.html)
+
+This is the main template called by the `form()` tag - this is a required template. It simply calls the two templates below. You could contain all your templates through this single template file - that's entirely up to you.
 
 You'll have access to the following variables globally in the template:
 
 ```
 {
 	entry, // the EntryModel that we're fetching comment on
-	comments, // a structured, nested array of all comments for this entry
+	comments, // a structured, nested array of all [Comments](https://github.com/engram-design/Comments/wiki/Comment-ElementType) for this entry
 }
 ```
 
-You'll notice that there are 2 macros defined in the `comments` template - `commentForm()` and `printComments()`. They are recursive, to make threaded commenting possible. You're free to implement this however you like, but please read the [Comment form](https://github.com/engram-design/Comments/wiki/Template-Reference#comment-form) section to ensure your form contains all the required fields.
+
+#### comment.html [view template](https://github.com/engram-design/Comments/master/comments/templates/_forms/templates/comment.html)
+
+This contains a macro that recursively prints out a list of comments for the current entry. This produces a tree-like list of comments.
+
+It also includes a comment form underneath each comment, to allow users to easily reply to a comment.
 
 
-## Comment form
+#### form.html [view template](https://github.com/engram-design/Comments/master/comments/templates/_forms/templates/form.html)
 
-You can create your own commenting form, should you wish. There are some required fields and settings that you must include however. Below is the simplest form implementation:
+A simple form that handles both logged-in users, and anonymous users. There are some required fields and settings that you must include however. Below is the simplest form implementation with all required fields:
 
 ```
-<form method="post">
+<form method="post" action="" accept-charset="UTF-8">
     <input type="hidden" name="action" value="comments/add">
     <input type="hidden" name="entryId" value="{{ entry.id }}">
     {% if currentUser %}<input type="hidden" name="userId" value="{{ currentUser.id }}">{% endif %}
