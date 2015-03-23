@@ -14,9 +14,9 @@ With this template tag, you can output a list of comments for the particular ent
 ### Parameters
 
 - `entry` _(EntryModel)_ - Pass in the EntryModel to fetch comments for. Required.
-- `params` _(object)_ - Options to filter comments by. Supports any options available to [http://buildwithcraft.com/docs/templating/craft.entries](craft.entries). Optional
+- `params` _(object)_ - Options to filter comments by. Supports any options available to [craft.entries](http://buildwithcraft.com/docs/templating/craft.entries). Optional
 
-The template tag does not include any CSS or JS to assist with your forms. The HTML code is based largely on Bootstrap, and is easily stylable through the many classes provided. Have a look at [comments.html](https://github.com/engram-design/Comments/master/comments/templates/_forms/templates) for the templating code used.
+The template tag does not include any CSS or JS to assist with your forms. The HTML code is based largely on Bootstrap, and is easily stylable through the many classes provided. Have a look at [comments.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates) for the templating code used.
 
 To customise this form, consult the [Overriding templates](https://github.com/engram-design/Comments/wiki/Template-Reference#overriding-templates) section.
 
@@ -54,7 +54,7 @@ Navigate to the following folder in the plugin directory `craft/plugins/comments
 There are 3 template files that are available to you. You can use all 3, or just the `comments.html` file.
 
 
-#### comments.html [view template](https://github.com/engram-design/Comments/master/comments/templates/_forms/templates/comments.html)
+#### comments.html [view template](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comments.html)
 
 This is the main template called by the `form()` tag - this is a required template. It simply calls the two templates below. You could contain all your templates through this single template file - that's entirely up to you.
 
@@ -68,14 +68,14 @@ You'll have access to the following variables globally in the template:
 ```
 
 
-#### comment.html [view template](https://github.com/engram-design/Comments/master/comments/templates/_forms/templates/comment.html)
+#### comment.html [view template](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comment.html)
 
 This contains a macro that recursively prints out a list of comments for the current entry. This produces a tree-like list of comments.
 
 It also includes a comment form underneath each comment, to allow users to easily reply to a comment.
 
 
-#### form.html [view template](https://github.com/engram-design/Comments/master/comments/templates/_forms/templates/form.html)
+#### form.html [view template](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/form.html)
 
 A simple form that handles both logged-in users, and anonymous users. There are some required fields and settings that you must include however. Below is the simplest form implementation with all required fields:
 
@@ -103,4 +103,4 @@ The crucial parts are the `name` attributes for form elements, along with the `e
 
 ## Full example
 
-To get you started, we've provided a fully styled, Ajax-ready template to assist in getting things going. Have a look at our [example.html](https://github.com/engram-design/Comments/master/examples/example.html) file for more information.
+To get you started, we've provided a fully styled, Ajax-ready template to assist in getting things going. Have a look at our [example.html](https://github.com/engram-design/Comments/blob/master/examples/example.html) file for more information.
