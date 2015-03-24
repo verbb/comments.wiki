@@ -1,19 +1,19 @@
 
 ## Single-line comment form
 
-With this template tag, you can output a list of comments for the particular entry, along with a form for your users to fill out to comment. It also includes an individual form for each comment, to allow direct response to another users comment.
+With this template tag, you can output a list of comments on a particular element, along with a form for your users to fill out to comment. It also includes an individual form for each comment, to allow direct response to another users comment.
 
 ```
 {% set params = {
 	order: 'dateCreated asc',
 } %}
 
-{{ craft.comments.form(entry, params) }}
+{{ craft.comments.form(entry.id, params) }}
 ```
 
 ### Parameters
 
-- `entry` _(EntryModel)_ - Pass in the EntryModel to fetch comments for. Required.
+- `element.id` _(int)_ - The ID of the element to fetch comments on. Required.
 - `params` _(object)_ - Options to filter comments by. Supports any options available to [craft.entries](http://buildwithcraft.com/docs/templating/craft.entries). Optional
 
 The template tag does not include any CSS or JS to assist with your forms. The HTML code is based largely on Bootstrap, and is easily stylable through the many classes provided. Have a look at [comments.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates) for the templating code used.
@@ -62,15 +62,15 @@ You'll have access to the following variables globally in the template:
 
 ```
 {
-	entry, // the EntryModel that we're fetching comment on
-	comments, // a structured, nested array of all [Comments](https://github.com/engram-design/Comments/wiki/Comment-ElementType) for this entry
+	element, // the ElementModel that we're fetching comment on
+	comments, // a structured, nested array of all [Comments](https://github.com/engram-design/Comments/wiki/Comment-ElementType) for this element
 }
 ```
 
 
 #### comment.html [view template](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comment.html)
 
-This contains a macro that recursively prints out a list of comments for the current entry. This produces a tree-like list of comments.
+This contains a macro that recursively prints out a list of comments for the current element. This produces a tree-like list of comments.
 
 It also includes a comment form underneath each comment, to allow users to easily reply to a comment.
 
@@ -82,8 +82,7 @@ A simple form that handles both logged-in users, and anonymous users. There are 
 ```
 <form method="post" action="" accept-charset="UTF-8">
     <input type="hidden" name="action" value="comments/add">
-    <input type="hidden" name="entryId" value="{{ entry.id }}">
-    {% if currentUser %}<input type="hidden" name="userId" value="{{ currentUser.id }}">{% endif %}
+    <input type="hidden" name="elementId" value="{{ element.id }}">
     {{ getCsrfInput() }}
 
     {% if not currentUser %}
@@ -98,7 +97,7 @@ A simple form that handles both logged-in users, and anonymous users. There are 
 </form>
 ```
 
-The crucial parts are the `name` attributes for form elements, along with the `entryId` and `action` hidden fields. If you do not wish to support anonymous comments, remove the `userId` hidden input, and the fields inside the `if not currentUser` conditional.
+The crucial parts are the `name` attributes for form elements, along with the `elementId` and `action` hidden fields. If you do not wish to support anonymous comments, remove the fields inside the `if not currentUser` conditional.
 
 
 ## Full example
