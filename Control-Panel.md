@@ -4,7 +4,7 @@ Comments are managed through a dedicated page in your Control Panel. You'll find
 
 <img src="https://raw.githubusercontent.com/engram-design/Comments/master/screenshots/main.png" />
 
-The left-hand sidebar groups all comments by the entry they were made on.
+The left-hand sidebar groups all comments by the element they were made on.
 
 You can filter the right-hand side table as you need to. It's especially useful to filter by a comments status. You can also use the checkboxes on each row to update multiple comment's status at once.
 
