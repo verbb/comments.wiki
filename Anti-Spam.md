@@ -1,4 +1,4 @@
-Comments provides some protection against spam bots filling out your comment forms. By including the `{{ craft.comments.protect() }}` call in your form template, you'll be protected from the below 3 methods of spam bot submissions.
+The Comments plugin provides some protection against spam bots filling out your comment forms. By including the `{{ craft.comments.protect() }}` call in your form template, you'll be protected from the below 3 methods of spam bot submissions.
 
 #### Prevent non-browser form submissions
 
