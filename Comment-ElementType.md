@@ -30,7 +30,7 @@ The Comment ElementType provides the following properties, which can be called w
 
 ### Flags
 
-Users can flag a comment as inappropriate, you can use the following properties on the Comment element. Note that only logged in users should be able to flag a comment.
+Users can flag a comment as inappropriate. Note that only logged in users should be able to flag a comment.
 
 **Properties**
 
@@ -40,7 +40,7 @@ Users can flag a comment as inappropriate, you can use the following properties 
 
 ### Votes
 
-Users can vote on a comment, which they may agree, or disagree with.Note that only logged in users should be able to vote on a comment.
+Users can vote on a comment, which they may agree, or disagree with. Note that only logged in users should be able to vote on a comment.
 
 **Properties**
 
