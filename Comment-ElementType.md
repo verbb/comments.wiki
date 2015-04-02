@@ -3,7 +3,7 @@
 The Comment ElementType provides the following properties, which can be called when using the provided template tags.
 
 
-### Properties
+**Properties**
 
 - `id` - ID of the comment.
 - `elementId` - ID of the element this comment was made on.
@@ -17,21 +17,35 @@ The Comment ElementType provides the following properties, which can be called w
 - `ipAddress` - Commenters IP Address.
 - `userAgent` - Commenters User Agent.
 - `comment` - The comment text.
+- `flags` - A collection of [flags](https://github.com/engram-design/Comments/wiki/Comment-ElementType#flags) for this comment.
+- `isFlagged` - If a comment receives more than a certain amount of flags, `isFlagged` will be true. This limit is configurable through the plugin settings. 
+- `votes` - A collection of [votes](https://github.com/engram-design/Comments/wiki/Comment-ElementType#votes) for this comment.
+
+**Actions**
+
+- `flagActionUrl` - The url action end-point to record a flag on a comment. This can be called directly, or via Ajax.
+- `upvoteActionUrl` - The url action end-point to upvote a comment. This can be called directly, or via Ajax.
+- `downvoteActionUrl` - The url action end-point to downvote a comment. This can be called directly, or via Ajax.
 
 
 ### Flags
 
-Users can flag a comment as inappropriate, you can use the following properties on the Comment element.
+Users can flag a comment as inappropriate, you can use the following properties on the Comment element. Note that only logged in users should be able to flag a comment.
 
-- `flagActionUrl` - The url action end-point to record a flag on a comment. This can be called directly, or via Ajax.
-- `isFlagged` - If a comment receives more than a certain amount of flags, `isFlagged` will be true. This limit is configurable through the plugin settings.
-- `flagCount` - The total amount of flags reported on this comment.
+**Properties**
 
+- `id` - ID of the flag.
+- `commentId` - ID of the comment this flag was made on.
+- `userId` - The user ID of the user who made this flag.
 
 ### Votes
 
-Users can vote on a comment, which they may agree, or disagree with.
+Users can vote on a comment, which they may agree, or disagree with.Note that only logged in users should be able to vote on a comment.
 
-- `upvoteActionUrl` - The url action end-point to upvote a comment. This can be called directly, or via Ajax.
-- `downvoteActionUrl` - The url action end-point to downvote a comment. This can be called directly, or via Ajax.
-- `voteCount` - The total amount of votes reported on this comment.
+**Properties**
+
+- `id` - ID of the vote.
+- `commentId` - ID of the comment this vote was made on.
+- `userId` - The user ID of the user who made this vote.
+- `upvote` - If this vote was recorded as an upvote.
+- `downvote` - If this vote was recorded as an downvote.
