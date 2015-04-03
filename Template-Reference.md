@@ -51,7 +51,7 @@ Navigate to the following folder in the plugin directory `craft/plugins/comments
 
 ### Template files
 
-There are 3 template files that are available to you. You can use all 3, or just the `comments.html` file.
+There are a number of template files that are available to you. You can use all, just the `comments.html` file, or create your own. The only compulsory file is the `comments.html` file.
 
 
 #### comments.html [view template](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comments.html)
@@ -74,6 +74,7 @@ This contains a macro that recursively prints out a list of comments for the cur
 
 It also includes a comment form underneath each comment, to allow users to easily reply to a comment.
 
+Separate files are used to print out the body of the comment, depending on the status of the comment (see [comments-approved.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comments-approved.html), [comments-spam.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comments-spam.html), [comments-pending.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comments-pending.html), [comments-trashed.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comments-trashed.html) ).
 
 #### form.html [view template](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/form.html)
 
@@ -92,7 +93,7 @@ A simple form that handles both logged-in users, and anonymous users. There are 
         <input name="fields[email]" type="text" />
     {% endif %}
 
-    <input name="fields[comment]" type="text" />
+    <textarea name="fields[comment]"></textarea>
 
     <input type="submit" value="Add Comment" />
 </form>
