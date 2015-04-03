@@ -20,9 +20,15 @@ The Comment ElementType provides the following properties, which can be called w
 - `flags` - A collection of [flags](https://github.com/engram-design/Comments/wiki/Comment-ElementType#flags) for this comment.
 - `isFlagged` - If a comment receives more than a certain amount of flags, `isFlagged` will be true. This limit is configurable through the plugin settings. 
 - `votes` - A collection of [votes](https://github.com/engram-design/Comments/wiki/Comment-ElementType#votes) for this comment.
+- `voteCount` - The total number of votes for this comment. Takes into account downvotes and upvotes.
+- `canVote` - Returns true if the user can vote on this comment. Must be a registered user and cannot be their own comment.
+- `canUpVote` - Checks `canVote` first, then checks to see if this user has already upvoted.
+- `canDownVote` - Checks `canVote` first, then checks to see if this user has already downvoted.
+
 
 **Actions**
 
+- `deleteActionUrl` - The url action end-point to delete (trash) a comment. This can be called directly, or via Ajax.
 - `flagActionUrl` - The url action end-point to record a flag on a comment. This can be called directly, or via Ajax.
 - `upvoteActionUrl` - The url action end-point to upvote a comment. This can be called directly, or via Ajax.
 - `downvoteActionUrl` - The url action end-point to downvote a comment. This can be called directly, or via Ajax.
