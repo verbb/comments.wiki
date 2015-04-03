@@ -74,7 +74,7 @@ This contains a macro that recursively prints out a list of comments for the cur
 
 It also includes a comment form underneath each comment, to allow users to easily reply to a comment.
 
-Separate files are used to print out the body of the comment, depending on the status of the comment (see [comments-approved.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comments-approved.html), [comments-spam.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comments-spam.html), [comments-pending.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comments-pending.html), [comments-trashed.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comments-trashed.html) ).
+Separate files are used to print out the body of the comment, depending on the status of the comment (see [comment-approved.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comment-approved.html), [comment-spam.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comment-spam.html), [comment-pending.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comment-pending.html), [comment-trashed.html](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/comment-trashed.html) ).
 
 #### form.html [view template](https://github.com/engram-design/Comments/blob/master/comments/templates/_forms/templates/form.html)
 
