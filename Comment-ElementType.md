@@ -17,6 +17,7 @@ The Comment ElementType provides the following properties, which can be called w
 - `ipAddress` - Commenters IP Address.
 - `userAgent` - Commenters User Agent.
 - `comment` - The comment text.
+- `isClosed` - Comments can be closed for an element, allowing existing comments to be visible, but no new comments to be made. Editing, deleting and replying are disabled.
 - `flags` - A collection of [flags](https://github.com/engram-design/Comments/wiki/Comment-ElementType#flags) for this comment.
 - `isFlagged` - If a comment receives more than a certain amount of flags, `isFlagged` will be true. This limit is configurable through the plugin settings. 
 - `votes` - A collection of [votes](https://github.com/engram-design/Comments/wiki/Comment-ElementType#votes) for this comment.
@@ -24,6 +25,7 @@ The Comment ElementType provides the following properties, which can be called w
 - `canVote` - Returns true if the user can vote on this comment. Must be a registered user and cannot be their own comment.
 - `canUpVote` - Checks `canVote` first, then checks to see if this user has already upvoted.
 - `canDownVote` - Checks `canVote` first, then checks to see if this user has already downvoted.
+- `isPoorlyRated` - If a comment receives more than a certain amount of downvotes, `isPoorlyRated` will be true. This limit is configurable through the plugin settings. 
 
 
 **Actions**
