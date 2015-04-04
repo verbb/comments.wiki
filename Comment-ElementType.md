@@ -17,7 +17,7 @@ The Comment ElementType provides the following properties, which can be called w
 - `ipAddress` - Commenters IP Address.
 - `userAgent` - Commenters User Agent.
 - `comment` - The comment text.
-- `isClosed` - Comments can be closed for an element, allowing existing comments to be visible, but no new comments to be made. Editing, deleting and replying are disabled.
+- `isClosed` - Comments can be closed for an element, allowing existing comments to be visible, but no new comments to be made. Editing, deleting and replying are disabled. This may also return true if you've set a value for 'Auto-close comments' in the plugin settings.
 - `flags` - A collection of [flags](https://github.com/engram-design/Comments/wiki/Comment-ElementType#flags) for this comment.
 - `isFlagged` - If a comment receives more than a certain amount of flags, `isFlagged` will be true. This limit is configurable through the plugin settings. 
 - `votes` - A collection of [votes](https://github.com/engram-design/Comments/wiki/Comment-ElementType#votes) for this comment.
