@@ -10,6 +10,6 @@ If you wish to customise this form, consult the [Template Overrides](https://git
 
 ## Full examples
 
-To get you started, we've provided two examples:
+To get you started, we've provided two fully functional, styled examples:
 - [Non-Ajax](https://github.com/engram-design/Comments/tree/master/examples/standard)
 - [Ajax](https://github.com/engram-design/Comments/tree/master/examples/ajax)
