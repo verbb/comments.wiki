@@ -18,4 +18,4 @@ Comments is a Craft CMS plugin that allows your users to comment on entries. Not
 - [Comment Element](https://github.com/engram-design/Comments/wiki/Comment-Element)
 
 ### Developers
-- [Hooks Reference](https://github.com/engram-design/Comments/wiki/Hooks-Reference)
+- [Events Reference](https://github.com/engram-design/Comments/wiki/Events-Reference)
