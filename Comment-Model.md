@@ -38,10 +38,10 @@ Commenters User Agent.
 The comment text.
 
 #### flags
-A collection of [FlagModel's](https://github.com/engram-design/Comments/wiki/Comment-ElementType#flags) for this comment.
+A collection of [FlagModel's](https://github.com/engram-design/Comments/wiki/Flag-Model) for this comment.
 
 #### votes
-A collection of [VoteModel's](https://github.com/engram-design/Comments/wiki/Comment-ElementType#votes) for this comment.
+A collection of [VoteModel's](https://github.com/engram-design/Comments/wiki/Vote-Model) for this comment.
 
 #### voteCount
 The total number of votes for this comment. Takes into account downvotes and upvotes.
