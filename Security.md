@@ -2,7 +2,7 @@
 
 The security panel in Settings allows you to check posted comments for certain values, and act accordingly if a match is found.
 
-Values are matched against every attribute that the [Comment ElementType](https://github.com/engram-design/Comments/wiki/Comment-ElementType) provides. This means that values can be words used in the comment, an email address, a URL, User Agent, or IP Address. Matching is case insensitive. 
+Values are matched against every attribute that the [Comment Model](https://github.com/engram-design/Comments/wiki/Comment-Model) provides. This means that values can be words used in the comment, an email address, a URL, User Agent, or IP Address. Matching is case insensitive. 
 
 **Comment Moderation**
 If a match is found, the comment will be marked as `pending`.
