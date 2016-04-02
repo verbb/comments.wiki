@@ -1,4 +1,11 @@
-### Control Panel
+### Installing
+
+Install the plugin as you would any other:
+- Add the comments directory into your craft/plugins directory.
+- Navigate to Settings -> Plugins and click the "Install" button.
+- Navigate to the Comments section in your main Control Panel Navigation
+
+### Comments Control Panel
 
 Comments are managed through a dedicated page in your Control Panel. You'll find it's very similar to editing entries or categories in Craft.
 
