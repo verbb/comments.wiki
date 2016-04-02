@@ -5,6 +5,7 @@ Comments is a Craft CMS plugin that allows your users to comment on entries. Not
 ### Getting Started
 - [Installing and Control Panel](https://github.com/engram-design/Comments/wiki/Control-Panel)
 - [Template Reference](https://github.com/engram-design/Comments/wiki/Template-Reference)
+- [Template Overrides](https://github.com/engram-design/Comments/wiki/Template-Overrides)
 - [Example CSS / JS](https://github.com/engram-design/Comments/wiki/Example-CSS---JS)
 - [Anti-Spam](https://github.com/engram-design/Comments/wiki/Anti-Spam)
 - [Permissions](https://github.com/engram-design/Comments/wiki/Permissions)
