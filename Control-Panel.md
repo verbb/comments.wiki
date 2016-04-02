@@ -5,6 +5,8 @@ Install the plugin as you would any other:
 - Navigate to Settings -> Plugins and click the "Install" button.
 - Navigate to the Comments section in your main Control Panel Navigation
 
+Once done, continue on to look at the [Comments Control Panel](https://github.com/engram-design/Comments/wiki/Control-Panel#comments-control-panel), or dive straight into [templating](https://github.com/engram-design/Comments/wiki/Template-Reference) to actually use commenting on your site.
+
 ### Comments Control Panel
 
 Comments are managed through a dedicated page in your Control Panel. You'll find it's very similar to editing entries or categories in Craft.
