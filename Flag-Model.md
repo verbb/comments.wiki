@@ -7,8 +7,8 @@ Users can flag a comment as inappropriate. Note that only logged in users should
 #### id
 ID of the flag.
 
-#### commentId
-ID of the comment this flag was made on.
+#### comment
+The [CommentModel](https://github.com/engram-design/Comments/wiki/Comment-Model) this flag was made on.
 
-#### userId
-The user ID of the user who made this flag.
+#### user
+The [UserModel](https://craftcms.com/docs/templating/usermodel) for the user who made this flag.
