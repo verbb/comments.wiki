@@ -19,9 +19,9 @@ By far the easiest and quickest way to setup commenting on your site. With this 
 Consult the [Example CSS / JS](https://github.com/engram-design/Comments/wiki/Example-CSS---JS) wiki article to get get started styling these elements.
 
 
-## Get all comments
+## Fetching comments
 
-This tag allows you to fetch all comments, according to the criteria you provide. This is useful for retrieving all comments for user (for use in their account), and lots more.
+This tag allows you to fetch comments according to the criteria you provide. This is useful for retrieving all comments for user (for use in their account), number of comments for an entry, and lots more.
 
 ```
 {% set params = {
@@ -31,7 +31,12 @@ This tag allows you to fetch all comments, according to the criteria you provide
 } %}
 
 {{ craft.comments.all(params) }}
+
+{% for entry in craft.entries.section('news') %}
+    Number of comments: {{ craft.comments.all({ element: entry }) | length }}
+{% endfor %}
 ```
+
 
 ### Parameters
 
