@@ -32,8 +32,10 @@ This tag allows you to fetch comments according to the criteria you provide. Thi
 
 {{ craft.comments.all(params) }}
 
+or
+
 {% for entry in craft.entries.section('news') %}
-    Number of comments: {{ craft.comments.all({ element: entry }) | length }}
+    Number of comments: {{ craft.comments.all({ elementId: entry.id }) | length }}
 {% endfor %}
 ```
 
