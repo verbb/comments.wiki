@@ -18,24 +18,16 @@ You can access comments from your templates via `craft.comments.all` which retur
 
 `craft.comments.all` supports the following parameters:
 
-### elementId
-
-### elementType
-
-### userId
-
-### status
-
-### name
-
-### email
-
-### url
-
-### ipAddress
-
-### userAgent
-
-### comment
-
-### order
+| Parameter | Description |
+| --- | --- |
+| `elementId` |  |
+| `elementType` |  |
+| `userId` |  |
+| `status` |  |
+| `name` |  |
+| `email` |  |
+| `url` |  |
+| `ipAddress` |  |
+| `userAgent` |  |
+| `comment` |  |
+| `order` |  |
