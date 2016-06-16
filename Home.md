@@ -3,7 +3,8 @@
 Comments is a Craft CMS plugin that allows your users to comment on entries. Not a fan of using Disqus? All you comments are stored in your Craft install, and hooked up to your existing users.
 
 ### Getting Started
-- [Installing and Control Panel](https://github.com/engram-design/Comments/wiki/Control-Panel)
+- [Installation](https://github.com/engram-design/Comments/wiki/Installation)
+- [Control Panel](https://github.com/engram-design/Comments/wiki/Control-Panel)
 - [Template Reference](https://github.com/engram-design/Comments/wiki/Template-Reference)
 - [Template Overrides](https://github.com/engram-design/Comments/wiki/Template-Overrides)
 - [Example CSS / JS](https://github.com/engram-design/Comments/wiki/Example-CSS---JS)
