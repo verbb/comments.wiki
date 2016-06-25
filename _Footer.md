@@ -1,0 +1,1 @@
+<a href="/wiki/01.-Installation">Next: <strong>Installation →</strong></a>
